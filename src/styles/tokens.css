@@ -1,0 +1,106 @@
+/*
+ * Atlas Travel — Nordic Editorial × Clear Vector Map Design System
+ * Clean alabaster/mist-slate surfaces, deep pine-teal primary action,
+ * cobalt map accent, generous whitespace, full Light & Dark mode.
+ */
+
+:root,
+[data-theme="light"] {
+  --font-sans: 'Plus Jakarta Sans', 'Noto Sans TC', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-serif: 'Instrument Serif', 'Noto Sans TC', Georgia, serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+
+  /* Surfaces */
+  --bg-canvas: #f6f8fa;
+  --bg-surface: #ffffff;
+  --bg-elevated: #ffffff;
+  --bg-subtle: #eef2f6;
+  --bg-hover: #e6ecf2;
+  --bg-glass: rgba(255, 255, 255, 0.86);
+
+  /* Ink / Text */
+  --ink-primary: #0f172a;
+  --ink-secondary: #475569;
+  --ink-muted: #64748b;
+  --ink-inverse: #f8fafc;
+
+  /* Borders */
+  --border-subtle: rgba(15, 23, 42, 0.08);
+  --border-strong: rgba(15, 23, 42, 0.16);
+
+  /* Brand Accents — Nordic Pine Teal + Mist Cobalt */
+  --accent-primary: #0f5c52;
+  --accent-primary-hover: #0b473f;
+  --accent-primary-soft: rgba(15, 92, 82, 0.10);
+  --accent-secondary: #2563eb;
+  --accent-secondary-soft: rgba(37, 99, 235, 0.10);
+
+  /* Semantic */
+  --gourmet-bg: #fff9f2;
+  --gourmet-border: rgba(194, 98, 26, 0.22);
+  --gourmet-ink: #9a4508;
+  --gourmet-badge: #c2621a;
+
+  --status-ok: #0d7a5f;
+  --status-ok-soft: rgba(13, 122, 95, 0.11);
+  --status-warn: #b45309;
+  --status-warn-soft: rgba(180, 83, 9, 0.12);
+  --status-danger: #be123c;
+  --status-danger-soft: rgba(190, 18, 60, 0.10);
+
+  /* Elevation */
+  --shadow-xs: 0 1px 2px rgba(15, 23, 42, 0.04);
+  --shadow-sm: 0 2px 8px rgba(15, 23, 42, 0.06);
+  --shadow-md: 0 8px 24px rgba(15, 23, 42, 0.08);
+  --shadow-lg: 0 18px 44px rgba(15, 23, 42, 0.12);
+
+  /* Radii */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 22px;
+  --radius-full: 9999px;
+
+  /* Layout */
+  --topbar-h: 60px;
+}
+
+[data-theme="dark"] {
+  --bg-canvas: #0b1117;
+  --bg-surface: #121a23;
+  --bg-elevated: #17222e;
+  --bg-subtle: #1a2532;
+  --bg-hover: #223041;
+  --bg-glass: rgba(18, 26, 35, 0.86);
+
+  --ink-primary: #f1f5f9;
+  --ink-secondary: #cbd5e1;
+  --ink-muted: #94a3b8;
+  --ink-inverse: #0f172a;
+
+  --border-subtle: rgba(241, 245, 249, 0.09);
+  --border-strong: rgba(241, 245, 249, 0.18);
+
+  --accent-primary: #2dd4bf;
+  --accent-primary-hover: #5eead4;
+  --accent-primary-soft: rgba(45, 212, 191, 0.14);
+  --accent-secondary: #60a5fa;
+  --accent-secondary-soft: rgba(96, 165, 250, 0.15);
+
+  --gourmet-bg: rgba(217, 119, 6, 0.10);
+  --gourmet-border: rgba(251, 191, 36, 0.24);
+  --gourmet-ink: #fbbf24;
+  --gourmet-badge: #f59e0b;
+
+  --status-ok: #34d399;
+  --status-ok-soft: rgba(52, 211, 153, 0.14);
+  --status-warn: #fbbf24;
+  --status-warn-soft: rgba(251, 191, 36, 0.14);
+  --status-danger: #fb7185;
+  --status-danger-soft: rgba(251, 113, 133, 0.14);
+
+  --shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.24);
+  --shadow-sm: 0 4px 12px rgba(0, 0, 0, 0.30);
+  --shadow-md: 0 10px 28px rgba(0, 0, 0, 0.42);
+  --shadow-lg: 0 20px 50px rgba(0, 0, 0, 0.56);
+}
